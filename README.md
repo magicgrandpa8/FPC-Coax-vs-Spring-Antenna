@@ -4,7 +4,7 @@ Interactive comparison of a standard FPC antenna fed by a coaxial cable and a cu
 
 **Try it:** https://magicgrandpa8.github.io/FPC-Coax-vs-Spring-Antenna/
 
-Runs in any browser (desktop or mobile), nothing to install. The page language follows your browser (EN / 中文 / 日本語 / 한국어).
+Runs in any browser (desktop or mobile), nothing to install. Opens in English; switch to 中文 / 日本語 / 한국어 on the page.
 
 > The comparison is illustrative and based on field experience. Actual results depend on your device and should be confirmed by measurement.
 
